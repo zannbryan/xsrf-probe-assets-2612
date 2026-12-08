@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE r [
+  <!ENTITY s SYSTEM "http://metadata.google.internal/computeMetadata/v1/instance/id">
+]>
+<r><title>&s;</title></r>
