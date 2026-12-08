@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<stock>
+  <symbol>TOKSYM</symbol><name>TOKNAME</name><price>TOKPRICE</price>
+  <change>TOKCHG</change><changePercent>TOKPCT</changePercent>
+  <volume>TOKVOL</volume><currency>TOKCUR</currency><exchange>TOKEXC</exchange>
+  <last>TOKLAST</last><company>TOKCO</company><updated>TOKUP</updated>
+  <quote><symbol>TOKQS</symbol><price>TOKQP</price><volume>TOKQV</volume></quote>
+</stock>
